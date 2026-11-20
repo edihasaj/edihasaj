@@ -44,6 +44,7 @@
 - 💬 **[Answerplane](https://answerplane.com)** - source-backed answers over business data.
 - 🐙 **[Oktapod](https://oktapod.ai)** *(Not yet public)* - personal agent runtime with memory and approvals.
 - 🤖 **[Agentic Suite](https://agenticsuite.io)** - custom AI agents connected to company tools and data.
+- 🧪 **[Surebranch 4B](https://huggingface.co/edihasaj/surebranch-4b)** - an open-weight research model that scores a fixed set of answers in one forward pass.
 - 🗣️ **[ChirpGo](https://chirpgo.app)** - offline macOS voice-to-text.
 - 📌 **[Tacktab](https://tacktab.com)** - turn a tablet into a controlled web display.
 - ⌨️ **[Foretype](https://foretype.app)** - system-wide, fully-local AI autocompletion for macOS.
