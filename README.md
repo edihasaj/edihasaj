@@ -61,6 +61,7 @@
 - 🧾 **[Invoicing](https://invoicing.applifyer.com)** - AI invoices and expenses.
 - 💸 **[SettleLoop](http://settle-loop.applifyer.com)** - split expenses.
 - 🎙️ **[Fjalim](https://fjalim.com)** - Albanian speech-to-text, captions, and API.
+- ⚡ **[Amperable](https://amperable.com)** - solar and battery retrofit screening behind existing grid connections.
 
 ### Legacy
 
