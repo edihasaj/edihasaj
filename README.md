@@ -40,6 +40,7 @@
 
 ## Projects
 
+- 🏗️ **[Heavylift](https://heavylift.run/)** - AI agent swarms for code, data, and research with independent checks.
 - 🔥 **[Farka](https://farka.ai)** - train, evaluate, and export specialist models.
 - 💬 **[Answerplane](https://answerplane.com)** - source-backed answers over business data.
 - 🐙 **[Oktapod](https://oktapod.ai)** *(Not yet public)* - personal agent runtime with memory and approvals.
@@ -55,7 +56,6 @@
 - ⚖️ **[Neni](https://neni.me)** - Kosovo law RAG with citations.
 - 🇪🇺 **[EUnifyer](https://eunifyer.com)** - cloud solution for Europe.
 - 🚀 **[Starterbase](https://starterbase.dev)** - SaaS base for agent-built apps.
-- 🧩 **[Problem Digest](https://problemdigest.com)** - problem discovery.
 - 🐛 **[Zapfeed](https://zapfeed.io)** - bug board and help center.
 - 🏢 **[KosovoBiz](https://kosovobiz.com)** - Kosovo business registry.
 - 🧾 **[Invoicing](https://invoicing.applifyer.com)** - AI invoices and expenses.
