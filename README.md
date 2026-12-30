@@ -55,7 +55,6 @@
 - 📶 **[BLE Priority](https://play.google.com/store/apps/details?id=com.applifyer.blepriority)** - BLE device management.
 - ⚖️ **[Neni](https://neni.me)** - Kosovo law RAG with citations.
 - 🇪🇺 **[EUnifyer](https://eunifyer.com)** - cloud solution for Europe.
-- 🚀 **[Starterbase](https://starterbase.dev)** - SaaS base for agent-built apps.
 - 🐛 **[Zapfeed](https://zapfeed.io)** - bug board and help center.
 - 🏢 **[KosovoBiz](https://kosovobiz.com)** - Kosovo business registry.
 - 🧾 **[Invoicing](https://invoicing.applifyer.com)** - AI invoices and expenses.
@@ -65,7 +64,6 @@
 
 ### Legacy
 
-- 🔗 **[EmbedLink](https://embed-link.com)** - link embedding.
 - 🗺️ **[leaflet-coord-projection](https://github.com/edihasaj/leaflet-coord-projection)** - Leaflet coordinate projection.
 - 🛒 **[medusa-plugin-reviews](https://github.com/edihasaj/medusa-plugin-reviews)** - Medusa reviews plugin.
 - 📟 **[ecr-bluetooth](https://github.com/edihasaj/ecr-bluetooth)** - Bluetooth fiscal integration.
