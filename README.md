@@ -61,6 +61,7 @@
 - 💸 **[SettleLoop](http://settle-loop.applifyer.com)** - split expenses.
 - 🎙️ **[Fjalim](https://fjalim.com)** - Albanian speech-to-text, captions, and API.
 - ⚡ **[Amperable](https://amperable.com)** - solar and battery retrofit screening behind existing grid connections.
+- 🏛️ **[CBAMDocs](https://cbamdocs.com)** - audit-ready EU CBAM Annex IV emissions dossiers for non-EU manufacturing exporters.
 
 ### Legacy
 
